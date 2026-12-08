@@ -6,6 +6,25 @@
     <description>Selected narrated articles.</description>
     <atom:link href="https://jcesarperez.github.io/audiolibrary/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <guid isPermaLink="false">042653a9d2d1e892fee88489d0d3409c4da655774c347f1771aa14abf2c456da</guid>
+      <title>What are tides?</title>
+      <link>https://oceanservice.noaa.gov/facts/tides.html</link>
+      <pubDate>Tue, 08 Dec 2026 21:45:40 GMT</pubDate>
+      <enclosure url="https://github.com/jcesarperez/audiolibrary/releases/download/episode-042653a9d2d1e892fee88489d0d3409c4da655774c347f1771aa14abf2c456da/episode.mp3" type="audio/mpeg" length="197679" />
+      <itunes:duration>33</itunes:duration>
+      <dc:source>oceanservice.noaa.gov</dc:source>
+      <itunes:author>US Department, National Oceanic, Atmospheric Administration</itunes:author>
+      <dc:date>2013-06-01</dc:date>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/source">oceanservice.noaa.gov</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/author">US Department</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/author">National Oceanic</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/author">Atmospheric Administration</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/topic">oceanography</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/topic">tides</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/year">2013</category>
+      <description>&lt;p&gt;Original article: &lt;a href="https://oceanservice.noaa.gov/facts/tides.html"&gt;https://oceanservice.noaa.gov/facts/tides.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Tags: oceanservice.noaa.gov, US Department, National Oceanic, Atmospheric Administration, oceanography, tides, 2013&lt;/p&gt;</description>
+    </item>
+    <item>
       <guid isPermaLink="false">48a6569772abdfd9f67b3859409d11ca7ba9d911df2fff16f20bb970560193b8</guid>
       <title>Earth's Moon</title>
       <link>https://science.nasa.gov/moon/</link>

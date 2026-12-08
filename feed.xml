@@ -1,9 +1,29 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Audio Library</title>
     <link>https://jcesarperez.github.io/audiolibrary/</link>
     <description>Selected narrated articles.</description>
     <atom:link href="https://jcesarperez.github.io/audiolibrary/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <guid isPermaLink="false">48a6569772abdfd9f67b3859409d11ca7ba9d911df2fff16f20bb970560193b8</guid>
+      <title>Earth's Moon</title>
+      <link>https://science.nasa.gov/moon/</link>
+      <pubDate>Tue, 08 Dec 2026 21:44:01 GMT</pubDate>
+      <enclosure url="https://github.com/jcesarperez/audiolibrary/releases/download/episode-48a6569772abdfd9f67b3859409d11ca7ba9d911df2fff16f20bb970560193b8/episode.mp3" type="audio/mpeg" length="184983" />
+      <itunes:duration>31</itunes:duration>
+      <dc:source>NASA Science</dc:source>
+      <itunes:author>Caela Barry, NASA Science Editorial Team, NASA Moon Team, Vi Nguyen</itunes:author>
+      <dc:date>2023-03-27</dc:date>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/source">NASA Science</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/author">Caela Barry</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/author">NASA Science Editorial Team</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/author">NASA Moon Team</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/author">Vi Nguyen</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/topic">astronomy</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/topic">moon</category>
+      <category domain="https://jcesarperez.github.io/audiolibrary/tags/year">2023</category>
+      <description>&lt;p&gt;Original article: &lt;a href="https://science.nasa.gov/moon/"&gt;https://science.nasa.gov/moon/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Tags: NASA Science, Caela Barry, NASA Science Editorial Team, NASA Moon Team, Vi Nguyen, astronomy, moon, 2023&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
